@@ -1,0 +1,94 @@
+[
+  {
+    "planningOnly": true,
+    "currency": "USD",
+    "country": "US",
+    "taxIncluded": false,
+    "stockChecked": false,
+    "template": "welcome-kits",
+    "title": "New hire welcome kits",
+    "people": 12,
+    "zip": "02139",
+    "budgetCents": 55000,
+    "needBy": null,
+    "selected": {
+      "product": "kit",
+      "name": "Essential Tee + Canvas Tote",
+      "delivery": "office",
+      "shipments": 1,
+      "items": [
+        {
+          "sku": "essential-tee",
+          "name": "Essential Tee",
+          "color": "Black",
+          "quantity": 12,
+          "unitCents": 2050,
+          "lineCents": 24600
+        },
+        {
+          "sku": "tote",
+          "name": "Canvas Tote",
+          "color": "Natural",
+          "quantity": 12,
+          "unitCents": 1590,
+          "lineCents": 19080
+        }
+      ],
+      "merchandiseCents": 43680,
+      "shippingCents": 2290,
+      "totalCents": 45970,
+      "perPersonCents": 3831,
+      "estimatedDelivery": "2026-12-30",
+      "meetsDeadline": null,
+      "withinBudget": true,
+      "remainingCents": 9030
+    },
+    "issues": []
+  },
+  {
+    "planningOnly": true,
+    "currency": "USD",
+    "country": "US",
+    "taxIncluded": false,
+    "stockChecked": false,
+    "template": "welcome-kits",
+    "title": "New hire welcome kits",
+    "people": 12,
+    "zip": "02139",
+    "budgetCents": 55000,
+    "needBy": null,
+    "selected": {
+      "product": "kit",
+      "name": "Essential Tee + Canvas Tote",
+      "delivery": "individual",
+      "shipments": 12,
+      "items": [
+        {
+          "sku": "essential-tee",
+          "name": "Essential Tee",
+          "color": "Black",
+          "quantity": 12,
+          "unitCents": 2050,
+          "lineCents": 24600
+        },
+        {
+          "sku": "tote",
+          "name": "Canvas Tote",
+          "color": "Natural",
+          "quantity": 12,
+          "unitCents": 1590,
+          "lineCents": 19080
+        }
+      ],
+      "merchandiseCents": 43680,
+      "shippingCents": 10320,
+      "totalCents": 54000,
+      "perPersonCents": 4500,
+      "estimatedDelivery": "2026-12-30",
+      "meetsDeadline": null,
+      "withinBudget": true,
+      "remainingCents": 1000
+    },
+    "issues": []
+  }
+]
